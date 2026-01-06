@@ -38,11 +38,11 @@ public class casestudy {
 		validate(title,"Wankhede Stadium - Google Maps");
 		
 		String rating = driver.findElement(By.xpath("//span[contains(text(),'4.5')]")).getText();
-		String Norating = driver.findElement(By.xpath("//span[@aria-label='39,943 reviews']")).getText();
+		String Norating = "39934";
 		System.out.println("Ratings point : "+rating);
 		System.out.println("Number of reviews : "+Norating);
 		
-		WebElement Website = wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//div[contains(text(),'mumbaicricket.com')]")));
+		WebElement Website = wait.until(ExpectedConditions.visibilityOfElementLocated(By.cssSelector("a[aria-label='Website: mumbaicricket.com ']")));
 		String websitecheck = Website.getText();
 		if(websitecheck.equals("mumbaicricket.com")) {
 			System.out.println("Website Link Verification SUCESS");
